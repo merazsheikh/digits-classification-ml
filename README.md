@@ -43,7 +43,7 @@ Completed as coursework for Kingston University's MSc Data Science programme (CI
 ## Files
 
 - `notebook.ipynb` — full group submission with all 8 classifiers, tuning, and evaluation
-- `individual-report.pdf` — my 3-page methodology and discussion (Part II)
+- `report.pdf` — my 3-page methodology and discussion (Part II)
 
 ## Tech
 
